@@ -1,12 +1,14 @@
-# Ehimwenma Usoh
+# Agentic AI & Visual Quality Assurance — Case Study
 
-### Agentic AI Evaluation | Visual Quality Assurance | Creative Photography
+**Ehimwenma Usoh** · Supporting project
 
-Welcome to my professional portfolio, showcasing practical projects in agentic AI evaluation, visual quality assurance, photography and creative editing.
+**[Main professional portfolio — AI Evaluation & Reviewer QA](https://github.com/Geraldusoh)**
+
+This specialist project complements my main AI evaluation portfolio with practical work in agentic AI evaluation, visual quality assurance, photography and creative editing.
 
 My work focuses on evaluating AI-generated outputs, identifying quality issues, applying structured evaluation criteria and improving results through iterative feedback and validation.
 
-## My Projects
+## Case study and supporting creative work
 
 ### 01 — Agentic AI Evaluation & Visual Quality Assurance
 
