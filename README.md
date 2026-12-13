@@ -1,6 +1,8 @@
-# Agentic AI & Visual Quality Assurance — Case Study
+# Ehimwenma Usoh — Creative Design & Visual Portfolio
 
-**Ehimwenma Usoh** · Supporting project
+**Ehimwenma Usoh** · Personal creative portfolio
+
+[Explore selected creative work and tooling](https://geraldusoh.github.io/visual-evaluation-portfolio/)
 
 **[Main professional portfolio — AI Evaluation & Reviewer QA](https://github.com/Geraldusoh)**
 
@@ -12,7 +14,7 @@ My work focuses on evaluating AI-generated outputs, identifying quality issues, 
 
 ### 01 — Agentic AI Evaluation & Visual Quality Assurance
 
-[View Agentic AI Evaluation Portfolio](https://geraldusoh.github.io/visual-evaluation-portfolio/)
+[View AI-assisted visual direction case study](https://geraldusoh.github.io/visual-evaluation-portfolio/case-study.html)
 
 **Case Study: AI-Assisted LinkedIn Banner Optimisation**
 
