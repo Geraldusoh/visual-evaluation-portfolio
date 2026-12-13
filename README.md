@@ -12,7 +12,7 @@ My work focuses on evaluating AI-generated outputs, identifying quality issues, 
 
 ### 01 — Agentic AI Evaluation & Visual Quality Assurance
 
-[View Agentic AI Evaluation Portfolio](https://geraldusoh.github.io/terac-portfolio/)
+[View Agentic AI Evaluation Portfolio](https://geraldusoh.github.io/visual-evaluation-portfolio/)
 
 **Case Study: AI-Assisted LinkedIn Banner Optimisation**
 
@@ -30,7 +30,7 @@ The case study highlights my approach to evidence-based evaluation, quality cont
 
 ### 02 — Photography & Creative Portfolio
 
-[View Photography Portfolio — 11 Original Photographs](https://geraldusoh.github.io/terac-portfolio/photography.html)
+[View Photography Portfolio — 11 Original Photographs](https://geraldusoh.github.io/visual-evaluation-portfolio/photography.html)
 
 A personal collection of 11 original photographs showcasing architectural photography, urban environments, natural lighting, visual composition and creative storytelling.
 
